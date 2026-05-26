@@ -117,7 +117,7 @@ npm run dev
 |----------|-------------|---------|
 | `PORT` | Server port | `5000` |
 | `NODE_ENV` | Environment | `development` or `production` |
-| `MONGODB_URI` | MongoDB connection string | `mongodb+srv://username:passwordh@cluster.mongodb.net/` |
+| `MONGODB_URI` | MongoDB connection string | `yourpassword` |
 | `GROQ_API_KEY` | Groq API key (Llama) | Get from [console.groq.com](https://console.groq.com) |
 | `GOOGLE_CLIENT_ID` | Google OAuth Client ID | From [Google Cloud Console](https://console.cloud.google.com) |
 | `GOOGLE_CLIENT_SECRET` | Google OAuth Client Secret | Same as above |
@@ -129,7 +129,7 @@ npm run dev
 ```env
 PORT=5000
 NODE_ENV=development
-MONGODB_URI=mongodb+srv://username:pass@cluster.mongodb.net/?retryWrites=true
+MONGODB_URI=yourpassword
 GROQ_API_KEY=gsk_xxxxx
 GOOGLE_CLIENT_ID=xxxxx.apps.googleusercontent.com
 GOOGLE_CLIENT_SECRET=GOCSPX-xxxxx
